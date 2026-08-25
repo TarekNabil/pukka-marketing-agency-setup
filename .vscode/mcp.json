@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"teko-mcp-server-7d4d1573": {
+			"url": "https://mcp.cloudflare.com/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
